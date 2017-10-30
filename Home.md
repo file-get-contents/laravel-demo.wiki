@@ -2,7 +2,7 @@
 ### 例子
 ## 测试
 [百度](http://www.baidu.com)
-`
+```
 <?php
 //header('content-Type: image/png');
 
@@ -29,7 +29,7 @@ require_once './vendor/autoload.php';
     </body>
 </html>
 
-`
+```
 
 > 111111111111
 
